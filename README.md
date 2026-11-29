@@ -1,9 +1,12 @@
 # react-native-method-elements
 
-[![NPM](https://img.shields.io/npm/v/react-method-elements.svg)](https://www.npmjs.com/package/react-native-method-elements)   
+> [!WARNING]
+> **Deprecated** — Use [`@methodfi/opal-react-native`](https://docs.methodfi.com/opal/quickstart) instead ([Opal docs](https://docs.methodfi.com/opal/overview)).
+
+[![NPM](https://img.shields.io/npm/v/react-native-method-elements.svg)](https://www.npmjs.com/package/react-native-method-elements)   
 
 ## Introduction
-Official react native components for Method. See [Method Elements reference](https://docs.methodfi.com/api/elements/intro) to learn more.
+Official react native components for Method. See [Method Elements reference](https://docs.methodfi.com/elements/overview) to learn more.
 
 ## Install  
 
