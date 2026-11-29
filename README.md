@@ -1,13 +1,7 @@
 # react-native-method-elements
 
 > [!WARNING]
-> **Legacy SDK — Superseded by Method Opal**
->
-> Method Elements has been superseded by **Method Opal**, Method's current drop-in UI SDK for credential-free account connectivity, identity verification, and payments.
->
-> - **React Native SDK:** `npm install @methodfi/opal-react-native`
-> - **Opal Quickstart:** https://docs.methodfi.com/opal/quickstart
-> - **Opal Overview:** https://docs.methodfi.com/opal/overview
+> **Deprecated** — Use [`@methodfi/opal-react-native`](https://docs.methodfi.com/opal/quickstart) instead ([Opal docs](https://docs.methodfi.com/opal/overview)).
 
 [![NPM](https://img.shields.io/npm/v/react-native-method-elements.svg)](https://www.npmjs.com/package/react-native-method-elements)   
 
